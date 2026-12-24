@@ -1,21 +1,25 @@
 
-html{font: size 24px;}
+p{
+  background-color:blue;
+}
 
-html{
+.white{
   color:white;
-  background-color: blue;
-  font-size: 1rem;}
+}
 
-  h3{
-    color: white;
-    background-color: rgb(0,100,0);
-    font-size: 0.75rem;}
-  
-  p{
-    color: #000080)
-    font-size:0.5rem;
-  }
+.yellow{
+  color:yellow;
+}
 
-  span{
-    color: red;
-  }
+#red{
+  color:red;
+}
+
+li{font-size:16px;}
+.string-yellow{color:yellow;}
+.string-blue{color:blue;}
+.string-red{color:red;}
+.back-gray{background-color:gray;}
+.back-green{background-color:green;}
+.back-brown{background-color:brown;}
+#small{font-size:12px;}
