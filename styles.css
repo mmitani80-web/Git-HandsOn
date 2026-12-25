@@ -1,25 +1,8 @@
+.content h2{font: size 32px;
+color:#6B8E23;}
 
-p{
-  background-color:blue;
-}
+.content p{font-size:20px;
+color:#20B2AA;}
 
-.white{
-  color:white;
-}
+.side h3 +p{color:red;}
 
-.yellow{
-  color:yellow;
-}
-
-#red{
-  color:red;
-}
-
-li{font-size:16px;}
-.string-yellow{color:yellow;}
-.string-blue{color:blue;}
-.string-red{color:red;}
-.back-gray{background-color:gray;}
-.back-green{background-color:green;}
-.back-brown{background-color:brown;}
-#small{font-size:12px;}
