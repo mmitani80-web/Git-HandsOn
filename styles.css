@@ -1,10 +1,9 @@
-p{display: inline-block;
- background-color: #00008B;
- color:white;
- width:160px;
- text-align:center;
- padding:10px 0;
- margin-right: 20px;
- border-style:dotted ridge ridge solid;
- border-color:yellow yellow red yellow;
- border-width:5px 10px 10px 5px;}
+li{border: #192F60 1px solid;
+border-radius: 8px;}
+
+header{border-radius:20px 20px 0 0;}
+
+
+div{border-radius: 0 0 20px 20px;}
+
+main{overflow: auto;}
